@@ -12,7 +12,7 @@ Arquitetura computacional
 
 YOLOv5n
 
-MobileNet V2
+MobileNet
 
 Python
 
