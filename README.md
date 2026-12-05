@@ -19,9 +19,3 @@ Python
 OpenCV
 
 PyTorch
-
-ONNX
-
-NVIDIA TensorRT
-
-NVIDIA Jetson Nano
