@@ -4,9 +4,7 @@ Trabalho de Conclusão de Curso — Especialização em Sistemas Aeronáuticos �
 
 Autor: Paulo Fernando Betschart
 
-Objetivo
-
-Desenvolvimento de um sistema de visão computacional embarcada em aeronave remotamente pilotada para detecção, rastreamento, contagem e identificação de possíveis não conformidades visuais em módulos fotovoltaicos.
+Objetivo: Desenvolvimento de um sistema de visão computacional embarcada em aeronave remotamente pilotada para detecção, rastreamento, contagem e identificação de possíveis não conformidades visuais em módulos fotovoltaicos.
 
 Arquitetura computacional
 
